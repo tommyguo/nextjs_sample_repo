@@ -18,6 +18,8 @@ Visit http://localhost:3000 to access the site
 
 # Helpful VSCode Extensions
 
-# Testing
-
-Dockerfile needs to build successfully
+Docker
+ESLint
+Jest Runner
+Prettier - Code formatter
+Tailwind CSS IntelliSense
